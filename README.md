@@ -1,4 +1,4 @@
-# Hi 👋, I'm Oyugi
+# Hi 👋, Oyugi here,
 
 **Software Engineer | Data Analyst | Student & Researcher**  
 
