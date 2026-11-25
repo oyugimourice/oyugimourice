@@ -1,28 +1,59 @@
-# Hi, I’m Oyugi Mourice
 
-## Software Engineer | Backend, Microservices, Payments
+# Hi there 👋
 
-I focus on clear service boundaries, reliable data flow, and practical engineering.  
-I build backend systems used in production.
+I'm **Oyugi Mourice** — a software engineer.
 
-## What I care about
-- Clean service boundaries  
-- Reliable systems  
-- Practical engineering over theory 
+- A Dreamer of Possibilities. 
+- A Questioner of Assumptions. 
+- A Builder of Things.
 
-## 💻 Tech Stack  
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)  ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)  ![Jest](https://img.shields.io/badge/jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)  ![Postman](https://img.shields.io/badge/postman-%23FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white) 
+### 🌱 What I'm building now
 
-## Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oyugimourice/)  
+[**TRACE DPP**](https://www.tracedpp.app/) ~ A Digital Product Passport system for Kenyan agricultural exports. It combines product traceability, cryptographic verification, and automated compliance checks to help exporters demonstrate that their products meet international requirements.
 
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=oyugimourice&theme=dark&hide_border=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=oyugimourice&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=oyugimourice&theme=dark&hide_border=false&layout=compact)
+[**Waymark**](#) ~ An ongoing project I'm building and exploring.
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+### 🧭 Experience
 
-<!--## 💰 Support
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/oyugimaurice22@gmail.com) -->
+- **Software Engineer** — building software products, developing backend systems, creating web and mobile applications, and solving real-world problems through technology.
+- **Builder & Researcher** — exploring AI, distributed systems, data engineering, and emerging technologies through practical projects and research.
+
+### 🛠️ Tech I work with most
+
+`TypeScript` · `JavaScript` · `Python` · `Java` · `Kotlin` · `PHP` · `React` · `Next.js` · `Flutter` · `Node.js` · `Fastify` · `PostgreSQL` · `MySQL` · `MongoDB` · `Docker` · `Stripe` · `PayPal`
+
+### 🔬 Areas I'm exploring
+
+- Artificial Intelligence and Machine Learning
+- Generative AI and AI-powered applications
+- Backend Engineering and System Design
+- Data Engineering and Analytics
+- Distributed Systems and Cryptography
+- Cloud Infrastructure and DevOps
+
+### ☕ Support my work
+
+  <a href="https://www.paypal.me/oyugimourice">
+    <img src="https://img.shields.io/badge/Support%20via%20PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" />
+  </a>
+</p>
+
+### 📬 Elsewhere
+
+<p align="left">
+  <a href="https://github.com/oyugimourice">
+    <img src="https://skillicons.dev/icons?i=github" width="35" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/oyugimourice/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://instagram.com/oyugimourice_">
+    <img src="https://skillicons.dev/icons?i=instagram" width="35" alt="Instagram" />
+  </a>
+</p>
+
+---
+
+*"Curious about everything. Certain about nothing. Building anyway."*
