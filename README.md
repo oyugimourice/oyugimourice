@@ -1,11 +1,11 @@
 
 # Hi there 👋
 
-I'm **Oyugi Mourice** — a software engineer.
+I'm **Oyugi Mourice**
 
-- A Dreamer of Possibilities. 
+<!-- - A Dreamer of Possibilities. 
 - A Questioner of Assumptions. 
-- A Builder of Things.
+- A Builder of Things. -->
 
 ### 🌱 What I'm building now
 
