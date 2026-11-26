@@ -31,6 +31,10 @@ I'm **Oyugi Mourice**
 - Distributed Systems and Cryptography
 - Cloud Infrastructure and DevOps
 
+  ## 📊 GitHub Stats
+![](https://github-readme-streak-stats.herokuapp.com/?user=oyugimourice&theme=dark&hide_border=false)
+![](https://github-readme-stats.vercel.app/api?username=oyugimourice&theme=dark&hide_border=false)
+
 ### ☕ Support my work
 
   <a href="https://www.paypal.me/oyugimourice">
