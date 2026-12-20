@@ -11,7 +11,7 @@ I'm **Oyugi Mourice**
 
 [**TRACE DPP**](https://www.tracedpp.app/) ~ A Digital Product Passport system for Kenyan agricultural exports. It combines product traceability, cryptographic verification, and automated compliance checks to help exporters demonstrate that their products meet international requirements.
 
-[**Waymark**](#) ~ An ongoing project I'm building and exploring.
+[**Waymark**](https://github.com/oyugimourice/waymark.git) ~ An ongoing project I'm building and exploring.
 
 ### 🧭 Experience
 
